@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "mOunzbBgGw/QHUz1PHgsTKiWBHBg41ZL6Q13GpuG8S8=",
+  "Source": "InsurancePremiumApi",
+  "BasePath": "_content/InsurancePremiumApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
